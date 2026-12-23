@@ -1,0 +1,6 @@
+Environment	Matched n	Observed mean (g)	Predicted mean (g)	Mean bias (g)	Squared bias/MSE (%)
+BJ	5814	243.01	110.76	-132.25	93.5
+HeB	5749	247.25	96.60	-150.65	93.4
+HN	5761	239.48	94.33	-145.15	93.4
+JL	5829	293.85	135.97	-157.88	91.4
+LN	5800	197.36	85.40	-111.97	91.4

@@ -1,0 +1,5 @@
+task	name	n_pairs	web_mean_s	cli_mean_s	mean_saving_s	cli_to_web_mean_ratio	n_web_faster	wilcoxon_statistic	p_exact_two_sided	p_holm
+T1	Data upload	6	68.79	694.866666667	626.076666667	10.10127441	6	0	0.03125	0.125
+T2	Model training	6	21.9116666667	290.41	268.498333333	13.2536700388	6	0	0.03125	0.125
+T3	Hybrid prediction	6	28.6333333333	430.821666667	402.188333333	15.0461583236	6	0	0.03125	0.125
+T4	Multi-trait ranking	6	51.705	244.711666667	193.006666667	4.73284337427	6	0	0.03125	0.125

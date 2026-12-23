@@ -1,0 +1,222 @@
+{
+  "input_name": "summary_results-6210.txt",
+  "input_sha256": "69dfc61aa4607014d299b6e4bcdc3d49db5adb94fe5bd31a1914394300198ad0",
+  "input_label_counts": {
+    "Observed": 31050,
+    "DeepGxE": 31050
+  },
+  "N": 6210,
+  "environment_order": [
+    "BJ",
+    "HeB",
+    "HN",
+    "JL",
+    "LN"
+  ],
+  "weights_raw": {
+    "W1": [
+      0.3,
+      0.2,
+      0.5
+    ],
+    "W2": [
+      0.0,
+      0.2,
+      0.5
+    ],
+    "W3": [
+      -0.3,
+      0.2,
+      0.5
+    ]
+  },
+  "trait_order": [
+    "DTT",
+    "PH",
+    "EW"
+  ],
+  "weights_abs_sum_normalized": {
+    "W1": [
+      0.3,
+      0.2,
+      0.5
+    ],
+    "W2": [
+      0.0,
+      0.28571428571428575,
+      0.7142857142857143
+    ],
+    "W3": [
+      -0.3,
+      0.2,
+      0.5
+    ]
+  },
+  "primary": {
+    "scenario": "W1",
+    "pcts": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "tests": 60,
+    "tails": {
+      "Top": {
+        "min_fold": 1.2428078250863062,
+        "max_fold": 2.7777777777777777,
+        "significant_q_lt_0_05": 30,
+        "total": 30
+      },
+      "Bottom": {
+        "min_fold": 2.371627502175805,
+        "max_fold": 5.520833333333333,
+        "significant_q_lt_0_05": 30,
+        "total": 30
+      }
+    },
+    "max_q": 0.011523046225513171,
+    "n_q_lt_0_05": 60
+  },
+  "sensitivity": {
+    "pct": 10,
+    "tests": 30,
+    "n_q_lt_0_05": 30,
+    "max_q": 0.011523046225513171,
+    "scenarios": {
+      "W1": {
+        "tails": {
+          "Top": {
+            "min_fold": 1.2869565217391303,
+            "max_fold": 2.7777777777777777,
+            "significant_q_lt_0_05": 5,
+            "total": 5
+          },
+          "Bottom": {
+            "min_fold": 3.9478260869565216,
+            "max_fold": 5.520833333333333,
+            "significant_q_lt_0_05": 5,
+            "total": 5
+          }
+        },
+        "max_q": 0.011523046225513171,
+        "n_q_lt_0_05": 10
+      },
+      "W2": {
+        "tails": {
+          "Top": {
+            "min_fold": 1.7739130434782608,
+            "max_fold": 2.7777777777777777,
+            "significant_q_lt_0_05": 5,
+            "total": 5
+          },
+          "Bottom": {
+            "min_fold": 1.9130434782608696,
+            "max_fold": 2.8521739130434782,
+            "significant_q_lt_0_05": 5,
+            "total": 5
+          }
+        },
+        "max_q": 1.7119536899936664e-09,
+        "n_q_lt_0_05": 10
+      },
+      "W3": {
+        "tails": {
+          "Top": {
+            "min_fold": 1.982608695652174,
+            "max_fold": 3.580034423407917,
+            "significant_q_lt_0_05": 5,
+            "total": 5
+          },
+          "Bottom": {
+            "min_fold": 1.5798611111111112,
+            "max_fold": 3.4782608695652173,
+            "significant_q_lt_0_05": 5,
+            "total": 5
+          }
+        },
+        "max_q": 3.3420378799103087e-06,
+        "n_q_lt_0_05": 10
+      }
+    }
+  },
+  "pairwise": [
+    {
+      "scenario_a": "W1",
+      "scenario_b": "W2",
+      "candidates_n": 6210,
+      "k": 621,
+      "spearman_rho": 0.8905126508470825,
+      "top_overlap_n": 500,
+      "top_overlap_pct": 80.51529790660226,
+      "bottom_overlap_n": 367,
+      "bottom_overlap_pct": 59.09822866344606
+    },
+    {
+      "scenario_a": "W1",
+      "scenario_b": "W3",
+      "candidates_n": 6210,
+      "k": 621,
+      "spearman_rho": 0.6823999179453594,
+      "top_overlap_n": 383,
+      "top_overlap_pct": 61.67471819645733,
+      "bottom_overlap_n": 86,
+      "bottom_overlap_pct": 13.848631239935587
+    },
+    {
+      "scenario_a": "W2",
+      "scenario_b": "W3",
+      "candidates_n": 6210,
+      "k": 621,
+      "spearman_rho": 0.9288510206329993,
+      "top_overlap_n": 504,
+      "top_overlap_pct": 81.15942028985508,
+      "bottom_overlap_n": 325,
+      "bottom_overlap_pct": 52.33494363929147
+    }
+  ],
+  "EW_hybrid": {
+    "RMSE_range_g": [
+      117.13527663081,
+      165.1243044168729
+    ],
+    "bias_range_g": [
+      -157.87644307771487,
+      -111.96740512068965
+    ],
+    "predicted_mean_range_g": [
+      85.39590350000002,
+      135.968581797907
+    ],
+    "observed_mean_range_g": [
+      197.36330862068965,
+      293.8450248756219
+    ],
+    "fraction_MSE_due_to_squared_bias_range": [
+      0.9137088086562343,
+      0.9347325642369165
+    ]
+  },
+  "archived_negative_direction_60_comparisons_reproduced": true,
+  "web_display_reference_reproduced": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "rounding": "half-up; top/bottom chosen with stable score-descending, hybrid-ID-ascending order",
+  "population_reference": "All predicted hybrids; observed targets use three-trait complete cases per environment",
+  "EW_parental_cv": {
+    "input_name": "parental_DeepGxE_cv_EW.tsv",
+    "input_sha256": "e2fb7a14b12a86267ce6a15fd33bddccd6c78324adddd03aae75dfdb2d21946e",
+    "RMSE_range_g": [
+      17.9750164443,
+      27.6935706486
+    ],
+    "evaluation_scope": "Fold-mean summaries from Supplemental Table S7; descriptive comparison with the distinct F1 population."
+  }
+}

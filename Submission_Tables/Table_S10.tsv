@@ -1,0 +1,4 @@
+Scenario pair	Spearman ρ	Top overlap (n)	Top overlap (%)	Bottom overlap (n)	Bottom overlap (%)
+W1 vs. W2	0.891	500	80.5	367	59.1
+W1 vs. W3	0.682	383	61.7	86	13.8
+W2 vs. W3	0.929	504	81.2	325	52.3
