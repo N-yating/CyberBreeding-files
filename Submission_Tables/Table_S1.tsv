@@ -1,6 +1,0 @@
-Species	Sample number	SNP number	Phenotype	Environmental data	Material type	Source
-Wheat	1,421	77,098	GY	Discrete	Inbred lines	CIMMYT
-Maize	237	72,137	DTT, EW, PH	Discrete and continuous	NCII parents	CUBIC (Liu et al., 2020); NCII (Xiao et al., 2021)
-Soybean	573	43,928	HSW	Discrete	Inbred lines	Karikari et al. (2020)
-Foxtail millet	76	122,617	TSLL, TSLW, MSH, MSW, MSPL, MSPD, FNL, MSPW, PGW, HKW, MSSN, SGN	Not supplied	Inbred lines	CropGS-Hub
-Rice	278	2,889	EarHT, dpoll, EarDia	Not supplied	Inbred lines	RFGB

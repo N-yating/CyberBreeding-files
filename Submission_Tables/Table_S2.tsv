@@ -1,4 +1,0 @@
-Category	Methods
-Statistical genomic prediction	GBLUP; RRBLUP; BayesA; BayesB; BayesC; Bayesian lasso; Bayesian ridge regression
-Machine learning	Support vector regression; random forest; LightGBM
-G×E-aware deep learning	DeepG×E with discrete-environment embeddings; DeepG×E_pro with continuous time-series environmental covariates
